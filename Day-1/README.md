@@ -1,29 +1,16 @@
-# Day 1 - Onboarding
+## Day 1 - Development Environment & Workflow
 
-## Date
-24 July 2026
+### Completed
+- Installed Python, Node.js, VS Code, Git, Postman
+- Created GitHub repository (Linkific-Tasks)
+- Learned SDLC and Git basics
+- Completed coding practice:
+  - hello.py
+  - list_tuple.py
+  - reverse_string.py
+  - largest_number.py
+  - browser_info.py
+  - html_css_js.py
 
-## Objective
-Complete the onboarding process and set up all required tools.
-
-## Tasks Completed
-- Attended onboarding session
-- Logged into Linkific Dashboard
-- Joined WhatsApp group
-- Created Google Sheet for daily updates
-- Shared Google Sheet with HR
-- Created GitHub repository
-
-## Learning
-- Understood the onboarding workflow
-- Learned how tasks will be assigned
-- Learned how daily updates will be maintained
-
-## Challenges
-- Daily Task section was empty.
-
-## Solution
-- HR confirmed that tasks will be assigned later.
-
-## Status
+### Status
 ✅ Completed
