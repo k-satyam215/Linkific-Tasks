@@ -1,0 +1,22 @@
+=== variable_constant.py ===
+Variable 'age': 21
+Variable 'age' after update: 22
+
+Constant 'PI': 3.14159
+Constant 'GST_RATE': 0.18
+
+Difference:
+1. Variable's value can change during program execution; a constant's value
+   is meant to stay fixed once assigned.
+2. Variables are written in lowercase/snake_case (age, total_price);
+   constants are written in UPPER_CASE by convention (PI, MAX_LIMIT).
+3. Python does not enforce constants at the language level (unlike 'final'
+   in Java or 'const' in JavaScript) — it relies on developer discipline
+   and naming convention.
+
+
+=== palindrome.py (input: racecar) ===
+Enter a string: 'racecar' is a Palindrome.
+
+=== count_vowels.py (input: Kadam Coffee) ===
+Enter a string: Number of vowels in 'Kadam Coffee': 5
