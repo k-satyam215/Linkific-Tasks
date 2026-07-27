@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kadam Coffee Roasters — Small-batch, single origin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Space+Mono:wght@400;700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Kadam<span>.</span></a>
+      <nav class="main-nav" aria-label="Primary" id="mainNav">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#visit" class="nav-link">Visit</a>
+      </nav>
+      <div class="header-actions">
+        <button class="bag-btn" id="bagBtn" aria-label="View bag">
+          Bag <span class="bag-count" id="bagCount">0</span>
+        </button>
+        <a href="#visit" class="btn btn-ghost nav-cta">Find us</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Roasted in small batches — Ranchi, Jharkhand</p>
+        <h1>Coffee, roasted<br>the way <em>kadam</em><br>trees grow — slow.</h1>
+        <p class="hero-sub">We source single-origin beans from three family farms in Chikmagalur and roast them in batches no larger than 12kg, so every bag tastes like the week it was picked, not the year.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">See this week's roast</a>
+          <a href="#process" class="btn btn-outline">How we roast</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="container stats-inner">
+          <div class="stat"><span class="stat-num">12kg</span><span class="stat-label">max batch size</span></div>
+          <div class="stat"><span class="stat-num">3</span><span class="stat-label">partner farms</span></div>
+          <div class="stat"><span class="stat-num">48hr</span><span class="stat-label">roast-to-ship</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div class="about-text">
+          <p class="eyebrow">Why "Kadam"</p>
+          <h2>Named after the tree that shades our first farm.</h2>
+          <p>The kadam tree grows fast for the first few years, then deliberately slows down — putting its energy into deeper roots and denser wood instead of height. That's the same trade-off we make with every batch: we could roast faster and ship more, but we'd rather roast smaller and taste better.</p>
+          <p>Kadam started in 2021 as a single drum roaster in a garage. Today it's still just that drum, and still just us — two roasters, one cupping table, and a weekly rotation of farms we visit in person.</p>
+        </div>
+        <ul class="about-facts">
+          <li><span class="fact-label">Founded</span><span class="fact-value">2021, Ranchi</span></li>
+          <li><span class="fact-label">Roasting method</span><span class="fact-value">Drum roast, wood-fired preheat</span></li>
+          <li><span class="fact-label">Sourcing</span><span class="fact-value">Direct trade, 3 farms</span></li>
+          <li><span class="fact-label">Shipping</span><span class="fact-value">Pan-India, 2–4 days</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROCESS (Flexbox timeline) -->
+    <section id="process" class="section process">
+      <div class="container">
+        <p class="eyebrow">From cherry to cup</p>
+        <h2>Four steps, none of them rushed.</h2>
+        <div class="timeline">
+          <div class="timeline-step">
+            <span class="step-num">01</span>
+            <h3>Pick</h3>
+            <p>Only ripe cherries, hand-picked at 1,200m+ elevation during a two-week window each farm gets a year.</p>
+          </div>
+          <div class="timeline-step">
+            <span class="step-num">02</span>
+            <h3>Rest</h3>
+            <p>Green beans rest for 30 days after processing, letting moisture even out before they ever meet heat.</p>
+          </div>
+          <div class="timeline-step">
+            <span class="step-num">03</span>
+            <h3>Roast</h3>
+            <p>Small 12kg batches, roasted to a profile unique to that farm's altitude and processing method.</p>
+          </div>
+          <div class="timeline-step">
+            <span class="step-num">04</span>
+            <h3>Rest again</h3>
+            <p>Bagged beans rest 5 more days off-gassing CO₂, then shipped — never sold straight off the roaster.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU (CSS Grid) -->
+    <section id="menu" class="section menu">
+      <div class="container">
+        <p class="eyebrow">This week's roast</p>
+        <h2>Three origins, three moods.</h2>
+        <div class="menu-grid">
+          <article class="menu-card" data-name="Chikmagalur Estate" data-price="480">
+            <div class="menu-card-top">
+              <h3>Chikmagalur Estate</h3>
+              <span class="menu-tag">Washed · Medium roast</span>
+            </div>
+            <p>Jaggery sweetness, orange peel, a clean finish. Our most balanced everyday cup.</p>
+            <div class="menu-price">₹480 <span>/ 250g</span></div>
+            <button class="btn btn-outline add-to-bag">Add to bag</button>
+          </article>
+          <article class="menu-card menu-card-featured" data-name="Coorg Peaberry" data-price="620">
+            <div class="menu-card-top">
+              <h3>Coorg Peaberry</h3>
+              <span class="menu-tag">Natural · Light-medium</span>
+            </div>
+            <p>Red fruit and cocoa nib upfront, with a syrupy body. Small lots, sells out first.</p>
+            <div class="menu-price">₹620 <span>/ 250g</span></div>
+            <button class="btn btn-primary add-to-bag">Add to bag</button>
+          </article>
+          <article class="menu-card" data-name="Araku Reserve" data-price="540">
+            <div class="menu-card-top">
+              <h3>Araku Reserve</h3>
+              <span class="menu-tag">Honey processed · Dark</span>
+            </div>
+            <p>Roasted spice, jaggery, and a low, cocoa-heavy finish. Built for filter coffee.</p>
+            <div class="menu-price">₹540 <span>/ 250g</span></div>
+            <button class="btn btn-outline add-to-bag">Add to bag</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT / CONTACT -->
+    <section id="visit" class="section visit">
+      <div class="container visit-grid">
+        <div>
+          <p class="eyebrow">Visit the roastery</p>
+          <h2>Cupping table's open Saturdays, 10am–1pm.</h2>
+          <p>Sit with us while a batch comes off the drum, taste it three ways, and take home whatever you liked best. No booking needed — just show up.</p>
+          <a href="#top" class="btn btn-primary">Get directions</a>
+        </div>
+        <address class="visit-details">
+          <p><strong>Address</strong><br>14 Kanke Road, Ranchi, Jharkhand 834008</p>
+          <p><strong>Hours</strong><br>Tue–Sun, 9am–6pm · Closed Mondays</p>
+          <p><strong>Contact</strong><br>hello@kadamcoffee.in · +91 98765 43210</p>
+        </address>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Kadam Coffee Roasters</span>
+      <span class="footer-note">Built as a Day 2–3 practice project — HTML, CSS &amp; JavaScript fundamentals.</span>
+    </div>
+  </footer>
+
+  <!-- Bag summary panel (toggled by JS) -->
+  <aside class="bag-panel" id="bagPanel" aria-hidden="true">
+    <div class="bag-panel-head">
+      <h3>Your bag</h3>
+      <button class="bag-close" id="bagClose" aria-label="Close bag">✕</button>
+    </div>
+    <ul class="bag-items" id="bagItems">
+      <li class="bag-empty">Your bag is empty.</li>
+    </ul>
+    <div class="bag-total">
+      <span>Total</span>
+      <span id="bagTotal">₹0</span>
+    </div>
+  </aside>
+  <div class="bag-overlay" id="bagOverlay"></div>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
